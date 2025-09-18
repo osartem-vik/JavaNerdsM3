@@ -51,6 +51,16 @@
             </div>
         </c:otherwise>
     </c:choose>
+    <c:if test="${not empty message}">
+        <div style="color: green;">
+            <c:out value="${message}"/>
+        </div>
+    </c:if>
+    <c:if test="${not empty error}">
+        <div style="color: red;">
+            <c:out value="${error}"/>
+        </div>
+    </c:if>
 </div>
 </body>
 </html>
